@@ -98,7 +98,7 @@
         </div>
         <p align='justify' class="lead mb-5">Cientista de Dados Especialista na <b>F1RST Digital Services</b> (Santander Brasil), Mestre em Ciências de Computação e Matemática Computacional pelo Instituto de Ciências Matemáticas e de Computação da USP (ICMC - USP), especialista em Machine Learning in Production pelo ITI-UFSCar e Bacharel em Ciência da Computação pelo Centro Universitário Eurípedes de Marília (UNIVEM).
         Tenho mais de 8 anos de experiência em IA, Ciência de Dados e PLN, sendo mais de 4 em soluções de <b>reconhecimento de fala</b> (ASR e VAD) e MLOps.
-        No mestrado, pesquisei a fusão multimodal de tweets e dados contextuais da cidade de São Paulo para apoio à Gestão de Desastres; na especialização, desenvolvi um pipeline de LLMOps para RAG de artigos científicos. De 2023 a 2025 fui docente colaborador do MBA em Machine Learning in Production do ITI-UFSCar, na disciplina de Ciclo de Vida de Modelos de Aprendizado de Máquina.
+        No mestrado, elaborei um modelo de fusão multimodal de tweets e dados contextuais da cidade de São Paulo para apoio à Gestão de Desastres; na especialização, desenvolvi um pipeline de LLMOps para RAG de artigos científicos. De 2023 a 2025 fui docente colaborador do MBA em Machine Learning in Production do ITI-UFSCar, na disciplina de Ciclo de Vida de Modelos de Aprendizado de Máquina.
         Tenho interesse em <b>Ciência de Dados</b>, <b>Aprendizado de Máquina</b>, <b>Inteligência Artificial Generativa</b>, <b>Processamento de Linguagem Natural</b> e <b>Engenharia de Machine Learning</b>.</p>
         <div class="social-icons">
           <a href="https://www.linkedin.com/in/thiago-gcosta/" target="_blank">
@@ -206,7 +206,7 @@
           <div class="resume-content">
             <h3 class="mb-0">F1RST Digital Services (Santander Brasil)</h3>
             <div class="subheading mb-3">Cientista de Dados Especialista | Engenharia de Machine Learning</div>
-            <div><b>Descrição:</b> Responsável por modelos de Machine Learning desde a concepção até o deploy e monitoramento.</div>
+            <div><b>Descrição:</b> Responsável pelo desenvolvimento de modelos de Machine Learning e e Deep Learning desde a concepção até o deploy e monitoramento.</div>
             <ul>
               <li>Modelos de Automatic Speech Recognition (ASR) e Speaker Diarization em áreas e empresas do grupo Santander, do planejamento ao suporte.</li>
               <li>Motores de ingestão de dados na camada Silver e de Named Entity Recognition (NER) em transcrições de ligações.</li>
@@ -223,7 +223,7 @@
           <div class="resume-content">
             <h3 class="mb-0">F1RST Digital Services (Santander Brasil)</h3>
             <div class="subheading mb-3">Cientista de Dados Sênior | Engenharia de Machine Learning</div>
-            <div><b>Descrição:</b> Responsável por modelos de Machine Learning desde a concepção até o deploy e monitoramento.</div>
+            <div><b>Descrição:</b> Responsável pelo desenvolvimento de modelos de Machine Learning e Deep Learning desde a concepção até o deploy e monitoramento.</div>
             <ul>
               <li>Modelos de Speaker Diarization, VAD e ASR que processam mais de 5 milhões de ligações, 11 vezes mais baratos que as soluções dos principais concorrentes.</li>
               <li>API de Speech-to-Text com arquitetura de streaming implantada em nuvem.</li>
@@ -571,6 +571,36 @@
     <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="projects">
       <div class="w-100">
         <h2 class="mb-5">Projetos</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-3">
+          <div class="resume-content">
+            <h3 class="mb-0">Explorando um pipeline de LLMOps para RAG de Artigos Científicos</h3>
+            <div><b>Tipo:</b> Trabalho de Conclusão de Curso do MBA em Machine Learning in Production (UFSCar)</div>
+            <div><b>Orientadora:</b> Profª. Dra. Marilde Terezinha Prado Santos</div>
+            <br>
+            <div align='justify'><b>Resumo:</b> Atualmente muito se tem discutido sobre a utilização de LLMs (Large Language Models) para a geração automática de textos para campanhas publicitárias, publicações em redes sociais, e-mails corporativos, entre outras aplicabilidades. No entanto, LLMs possuem diversos problemas, como a geração abundante de alucinações e respostas limitadas ao contexto de treinamento do modelo. Para solucionar esses desafios, está presente na literatura de GenAI (Generative Artificial Intelligence) uma técnica chamada RAG (Retrieval-Augmented Generation). Este trabalho possui o objetivo de elaborar um pipeline de LLMOps (Large Language Model Operations) capaz de realizar RAG com informações advindas de artigos científicos do periódico AECE (Advances in Electrical and Computer Engineering). O pipeline desenvolvido possui as seguintes etapas: captação automática de informações textuais, persistência de dados em base vetorial, Web Server de GenAI, API (Application Programming Interface) de RAG, interface conversacional e interface de observabilidade. Conclui-se que este trabalho apresenta um pipeline de LLMOps para RAG de artigos científicos de baixo custo, além de altamente escalável e adaptável para outros contextos.</div>
+            <div align='justify'><b>Palavras-chave:</b> Crawler, RAG, GenAI, LLMOps, Interface Conversacional, Base de Dados Vetorial, Observabilidade</div>
+            <br>
+            <div><b>Código:</b></div>
+            <ul>
+              <li><b>Web Crawler:</b> <a href="https://github.com/thiagogcosta/scientific-assistant-crawler" target="_blank">https://github.com/thiagogcosta/scientific-assistant-crawler</a></li>
+              <li><b>Web Server de IA Generativa:</b> <a href="https://github.com/thiagogcosta/dynamic-llamafile-docker" target="_blank">https://github.com/thiagogcosta/dynamic-llamafile-docker</a></li>
+              <li><b>API de RAG:</b> <a href="https://github.com/thiagogcosta/scientific-assistant-api" target="_blank">https://github.com/thiagogcosta/scientific-assistant-api</a></li>
+              <li><b>Interface conversacional:</b> <a href="https://github.com/thiagogcosta/scientific-assistant-interface" target="_blank">https://github.com/thiagogcosta/scientific-assistant-interface</a></li>
+              <li><b>Infraestrutura na nuvem e DAG do Airflow:</b> <a href="https://github.com/thiagogcosta/scientific-assistant-cloud-utils" target="_blank">https://github.com/thiagogcosta/scientific-assistant-cloud-utils</a></li>
+            </ul>
+            <div><b>Linguagens e Tecnologias:</b> Python, Selenium, LangChain, Sentence Transformers, ChromaDB, llamafile, Phi-3, llama-cpp-agent, FastAPI, Streamlit, Pydantic Logfire, Airflow, Docker, GitHub Actions, AWS (EC2 e CloudFormation), Poetry, Ruff</div>
+            <br>
+            <div><b>Demonstração:</b></div>
+            <div class="videoWrapper">
+              <iframe width="560" height="349" src="https://www.youtube.com/embed/X-jhxkizHg8" title="Demonstração do pipeline de LLMOps para RAG" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <br>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary">2023 até 2025</span>
+          </div>
+        </div>
         
         <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-3">
           <div class="resume-content">
