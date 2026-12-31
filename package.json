@@ -3,7 +3,10 @@
     "name": "startbootstrap-resume",
     "version": "5.0.8",
     "scripts": {
-        "start": "node_modules/.bin/gulp watch"
+        "vendor": "node scripts/vendor.js",
+        "css": "sass --load-path=node_modules --no-source-map --quiet scss/resume.scss css/resume.css && cleancss -o css/resume.min.css css/resume.css",
+        "js": "terser js/resume.js --compress --mangle --comments /^!/ -o js/resume.min.js",
+        "build": "npm run vendor && npm run css && npm run js"
     },
     "description": "Resume is a simple, yet elegant resume and CV theme for Bootstrap 4.",
     "keywords": [
@@ -29,22 +32,14 @@
         "url": "https://github.com/BlackrockDigital/startbootstrap-resume.git"
     },
     "dependencies": {
-        "@fortawesome/fontawesome-free": "5.10.2",
-        "bootstrap": "4.3.1",
-        "jquery": "3.4.1",
-        "jquery.easing": "^1.4.1"
+        "@fortawesome/fontawesome-free": "5.15.4",
+        "bootstrap": "4.6.2",
+        "jquery": "3.8.0",
+        "jquery.easing": "1.4.1"
     },
     "devDependencies": {
-        "browser-sync": "2.26.7",
-        "del": "5.1.0",
-        "gulp": "4.0.2",
-        "gulp-autoprefixer": "7.0.0",
-        "gulp-clean-css": "4.2.0",
-        "gulp-header": "2.0.9",
-        "gulp-plumber": "^1.2.1",
-        "gulp-rename": "1.4.0",
-        "gulp-sass": "4.0.2",
-        "gulp-uglify": "3.0.2",
-        "merge-stream": "2.0.0"
+        "clean-css-cli": "^5.6.3",
+        "sass": "^1.109.0",
+        "terser": "^5.51.4"
     }
 }
